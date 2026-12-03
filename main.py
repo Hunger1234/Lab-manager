@@ -2,7 +2,6 @@ import os
 import subprocess
 import sys
 import tempfile
-from unittest import result
 import urllib.request
 import ctypes
 import tkinter as tk
