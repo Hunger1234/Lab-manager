@@ -1,4 +1,4 @@
-# Lab App
+# Lab Manager
 
 A desktop application that brings everyday molecular biology lab tasks into one place. It keeps a GMO experiment log in Excel, searches the lab chemical inventory, transforms DNA and RNA sequences, and gives one-click access to the online tools and shared lab folders the team uses every day.
 
@@ -6,24 +6,30 @@ Built in Python with a Tkinter graphical interface designed in Figma.
 
 ## Features
 
-**GMO diary**
+### GMO diary
+
 A simple form for recording work with genetically modified organisms. Each entry is saved to an Excel file with the date, the person, the construct, the organism or cell line, the type of experiment and the storage method. The lab room is filled in automatically based on the experiment type, and the Excel file is created with the correct headers if it does not exist yet.
 
-**Chemical search**
+### Chemical search
+
 Searches the lab chemical inventory (Excel) by Czech name, English name or CAS number across all sheets, and returns where the chemical is stored. The search ignores letter case, so "ethanol" also finds "Ethanol".
 
-**Sequence tools**
+### Sequence tools
+
 Reverse, complement or reverse complement any DNA or RNA sequence. The app detects automatically whether the input is DNA or RNA and warns about invalid bases or mixed DNA and RNA input.
 
-**Quick links**
-One-click access to commonly used online tools
+### Quick links
+
+One-click access to commonly used online tools.
+
 - Tm calculators from Thermo Fisher and NEB
 - ExPASy Translate
 - Clustal Omega sequence alignment (EMBL-EBI)
 - UniProt and The Human Protein Atlas
 - Floreada for flow cytometry analysis
 
-**Shared lab folders**
+### Shared lab folders
+
 Opens the shared protocol folder and the team calendar directly from the app, on Windows, macOS and Linux.
 
 ## Project structure
@@ -49,8 +55,8 @@ All files in this repository contain example data only.
 Requires Python 3.10 or newer. Using a virtual environment is recommended.
 
 ```bash
-git clone https://github.com/Hunger1234/Lab-app.git
-cd Lab-app
+git clone https://github.com/Hunger1234/Lab-manager.git
+cd Lab-manager
 python3 -m venv .venv
 source .venv/bin/activate        # on Windows use .venv\Scripts\activate
 pip install -r requirements.txt
