@@ -1,0 +1,11 @@
+E.coli - DH5α
+E.coli - BJ
+E.coli - Stbl3
+HEK293.T
+LentiX
+Ampho Phoenix
+Hela
+MDA-MB-231
+MCF7
+HCT116
+DLD-1
