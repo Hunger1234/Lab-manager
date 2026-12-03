@@ -1,4 +1,3 @@
-#import random
 from datetime import datetime
 import os
 from pathlib import Path
@@ -8,7 +7,6 @@ from openpyxl import Workbook, load_workbook
 # Constants
 # -------------------------------
 
-#VOLUME_ML = random.randint(1, 5)                                        #testing feature, random volume between 1 and 5 ml
 
 EXPERIMENT_TYPES = [
     "Transformation of the bacteria for vector amplification",
